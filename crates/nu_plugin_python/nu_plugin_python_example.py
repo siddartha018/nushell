@@ -27,6 +27,8 @@ import sys
 import json
 
 
+import utils.transport
+import utils.session
 NUSHELL_VERSION = "0.115.2"
 PLUGIN_VERSION = "0.1.1"  # bump if you change commands!
 
